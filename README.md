@@ -38,9 +38,12 @@ Short Bio: With a research career deeply rooted in Earth observation, climate re
 
 - **PhD** — *Alma Mater Studiorum – Università di Bologna (UniBo), Italy* *(2021 – 2025)*  
   *Thesis: Big Data and 'Healthy Cities': Regeneration of Urban Contexts, Green Systems, and Safe and Healthy Lifestyles*
-- **M.Tech. in Remote Sensing & Geographic Information System** — *Indian Institute of Remote Sensing (IIRS), ISRO, India* *(2018 – 2020)*  
+  *Awarded Excellent cum Laude
+- **M.Tech. in Remote Sensing & Geographic Information System** — *Indian Institute of Remote Sensing (IIRS), ISRO, India* *(2018 – 2020)*
+  *Thesis: Integration of fine-scale Urban Parameters in WRF-urban for the simulation of Heat Waves* 
   *Awarded the Golden Jubilee Scholarship for Academic Excellence in M.Tech. (2020)*
-
+- **M.Sc. in Geography** — *S.S. Jain Subodh (P.G.) Autonomous College, India* *(2016 – 2018)*
+  *Awarded the Academic Excellence Award in M.Sc. for securing the highest score (2018)*
 ---
 
 ### Selected Publications
@@ -56,5 +59,5 @@ Short Bio: With a research career deeply rooted in Earth observation, climate re
 ### Technical Toolkit
 
 - **Programming & ML:** Python, Explainable AI (XAI), Deep Learning, Gradient Boosting, Spatial Statistics, Time-Series Analysis
-- **Geospatial & Cloud:** Google Earth Engine (GEE), QGIS, ArcGIS, Photogrammetry, Satellite Image Analysis (Landsat, Sentinel, MODIS)
+- **Geospatial & Cloud:** Google Earth Engine (GEE), QGIS, ArcGIS Pro, Satellite Image Analysis (Landsat, Sentinel, MODIS)
 - **Climate Modeling:** WRF-Urban (Weather Research and Forecasting)
