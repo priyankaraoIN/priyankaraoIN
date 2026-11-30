@@ -53,7 +53,7 @@ Short Bio: With a research career deeply rooted in Earth observation, climate re
 - **Do urban green spaces cool cities differently across latitudes? Spatial variability and climatic drivers of vegetation-induced cooling** — *Sustainable Cities and Society* (2025)  
   [[Paper]](https://doi.org/10.1016/j.scs.2025.106513) · [[Code Repository]](https://github.com/priyankaraoIN/Climate-Drivers-and-Vegetation-Induced-Cooling)
 - **A Framework Analyzing Climate Change, Air Quality and Greenery to Unveil Environmental Stress Risk Hotspots** — *Remote Sensing* (2024)  
-  [[Paper]](https://www.mdpi.com/2072-4292/16/14/2522)
+  [[Paper]](https://www.mdpi.com/2072-4292/16/13/2420)
 - **Exploring the land-use urban heat island nexus under climate change conditions using machine learning approach: A spatio-temporal analysis of remotely sensed data** — *Heliyon* (2023)  
   [[Paper]](https://doi.org/10.1016/j.heliyon.2023.e18423) · [[Code Repository]](https://github.com/priyankaraoIN/Land-Use-Urban-Heat-Island-Nexus-using-Machine-Learning)
 - **Spatio-temporal analysis of land surface temperature for identification of heat wave risk and vulnerability hotspots in Indo-Gangetic Plains of India** — *Theoretical and Applied Climatology* (2021)  
